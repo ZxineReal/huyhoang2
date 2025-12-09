@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="../assets/images/logo.png" />
+    <title>Đăng Nhập</title>
+    <link rel="stylesheet" href="../css/logIn.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form action="">
+        <div class="head">
+          <h1 class="title">Đăng nhập</h1>
+        </div>
+        <form action="">
+          <div class="column">
+            <label for="email">Email </label>
+            <input
+              name="email"
+              class="email"
+              type="email"
+              placeholder="Email"
+            />
+            <small class="error email_error"></small>
+          </div>
+          <div class="column">
+            <label for="password">Mật khẩu</label>
+            <input
+              type="password"
+              name="password"
+              class="password"
+              placeholder="Mật khẩu"
+            />
+            <small class="error password_error"></small>
+          </div>
+          <button>Đăng nhập</button>
+          <p class="wayToRegister">
+            Bạn chưa có tài khoản?<a href="./register.html">Đăng ký</a>
+          </p>
+        </form>
+      </form>
+    </div>
+    <script src="../js/log_in.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

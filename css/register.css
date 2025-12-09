@@ -1,0 +1,224 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 115vh;
+  background-color: #f0f0f0;
+  flex-direction: column;
+  background-color: rgb(57, 57, 57);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  height: fit-content;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(88, 87, 87, 0.1);
+  background-color: rgba(11, 13, 19, 1);
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 600;
+  color: #fff;
+}
+
+label {
+  display: flex;
+  color: #fff;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+input {
+  border: 1px solid white;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: black;
+  color: #fff;
+  padding: 10px;
+}
+
+.name {
+  display: flex;
+  gap: 10px;
+}
+
+.first_name {
+  width: 267px;
+  height: 50px;
+}
+
+.second_name {
+  width: 267px;
+  height: 50px;
+}
+.account_name {
+  width: 100%;
+  height: 50px;
+}
+.contact_method {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+.phone_number {
+  width: 267px;
+  height: 50px;
+}
+.email {
+  width: 267px;
+  height: 50px;
+}
+.password_input {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+.password {
+  width: 267px;
+  height: 50px;
+}
+
+.confirm_password {
+  width: 267px;
+  height: 50px;
+}
+
+button {
+  color: #fff;
+  background-image: linear-gradient(244.31deg, #fe6969 0%, #e30713 100%);
+  width: 100%;
+  height: 60px;
+  border-radius: 9999px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  padding: 10px;
+}
+.wayToLogIn {
+  display: flex;
+  justify-content: center;
+  color: #fff;
+}
+a {
+  text-decoration: none;
+  color: #fe6969;
+}
+button:hover {
+  background-image: linear-gradient(244.31deg, #e30713 0%, #fe6969 100%);
+  transition: all 0.5s linear with ease-in-out;
+  cursor: pointer;
+}
+a:hover {
+  color: #e30713;
+  transition: all 0.5s linear with ease-in-out;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 390px) {
+  .container {
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+  }
+  form {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+  }
+  .name,
+  .contact_method,
+  .password_input {
+    flex-direction: column;
+    gap: 0px;
+  }
+  .first_name,
+  .second_name,
+  .phone_number,
+  .email,
+  .password,
+  .confirm_password {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .container {
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+  }
+  form {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+  }
+  .name,
+  .contact_method,
+  .password_input {
+    flex-direction: column;
+    gap: 0px;
+  }
+  .first_name,
+  .second_name,
+  .phone_number,
+  .email,
+  .password,
+  .confirm_password {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+  }
+}
+
+.error {
+  color: red;
+  font-size: 16px;
+  display: block;
+  margin-bottom: 30px;
+  margin-top: 5px;
+}
+
+.my-swal-popup {
+  background-color: rgb(57, 57, 57);
+  box-shadow: 0 2px 10px rgba(88, 87, 87, 0.1);
+}
+
+.my-swal-title {
+  color: white;
+}
+
+.my-confirm-button {
+  background-image: linear-gradient(
+    244.31deg,
+    #e30713 0%,
+    #fe6969 100%
+  ) !important;
+  color: white !important;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý lịch chiếu</title>
+    <link rel="stylesheet" href="../css/schedule.css">
+    <link rel="stylesheet" href="../css/reset.css">
+</head>
+<body>
+   <div class="sidebar">
+      <h2>🎬 MovieAdmin</h2>
+      <ul>
+        <li><a href="../pages/dashboard.html">Trang chủ</a></li>
+        <li><a href="../pages/movie.html">Phim</a></li>
+        <li><a href="../pages/schedule.html">Lịch chiếu</a></li>
+        <li><a href="../pages/promotion-manager.html">Khuyến mãi</a></li>
+        <li><a href="../pages/events.html">Sự kiện</a></li>
+        <li><a href="../pages/festival-manager.html">Lễ hội</a></li>
+        <li><a href="../pages/settings.html">Cài đặt</a></li>
+      </ul>
+    </div>
+
+    <div class="main">
+        <div class="header">
+            <h1>Quản lý lịch chiếu</h1>
+            <button class="add-button">+ Thêm lịch chiếu</button>
+        </div>
+
+         <table class="schedule-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Lịch chiếu</th>
+                    <th>Tên phim</th>
+                    <th>Rạp chiếu</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div class="pagination">
+            <button id="prevBtn">Trước</button>
+            <button class="active" data-page="1">1</button>
+            <button data-page="2">2</button>
+            <button data-page="3">3</button>
+            <button id="nextBtn">Sau</button>
+        </div>
+    </div>
+
+    <div id="scheduleModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Thêm lịch chiếu</h2>
+            <button id="showScheduleFormBtn" class="add-schedule-btn">+ Thêm lịch chiếu</button>
+            <div id="scheduleList"></div>
+            <form id="scheduleForm">
+                <div class="form-group">
+                    <label for="scheduleMovie">Tên phim</label>
+                    <select id="scheduleMovie">
+                        <option value="">Chọn phim</option>
+                    </select>
+                    <span id="scheduleMovieError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="scheduleTheater">Rạp chiếu</label>
+                    <select id="scheduleTheater">
+                        <option value="">Chọn rạp</option>
+                        <option>Rạp 1</option>
+                        <option>Rạp 2</option>
+                        <option>Rạp 3</option>
+                        <option>Rạp 4</option>
+                        <option>Rạp 5</option>
+                    </select>
+                    <span id="scheduleTheaterError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="scheduleDate">Ngày chiếu</label>
+                    <input type="date" id="scheduleDate">
+                    <button type="button" id="addDateBtn" class="add-time-btn">Thêm ngày</button>
+                    <div id="dateList"></div>
+                    <span id="scheduleDateError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label for="scheduleTime">Giờ chiếu</label>
+                    <input type="time" id="scheduleTime">
+                    <button type="button" id="addTimeBtn" class="add-time-btn">Thêm giờ chiếu</button>
+                    <div id="timeList" class="time-list"></div>
+                    <span id="scheduleTimeError" class="error-message"></span>
+                </div>
+                <button type="submit">Lưu</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="deleteModal" class="modal">
+        <div class="delete-modal-content">
+            <span class="delete-close">&times;</span>
+            <p>Bạn có chắc chắn muốn xóa lịch chiếu của phim <strong id="deleteMovieName"></strong>?</p>
+            <div class="delete-actions">
+                <button id="confirmDelete">Xóa</button>
+                <button id="cancelDelete">Hủy</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="../js/schedule.js"></script>
+</body>
+</html>

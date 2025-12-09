@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trung tâm chiếu phim quốc gia</title>
+    <link rel="stylesheet" href="../css/user_manager.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../assets/images/favicon_io/favicon.ico"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="header-content">
+          <div class="header-left">
+            <div class="header-logo"></div>
+            <div class="header-text">
+              <p>TRUNG TÂM CHIẾU PHIM QUỐC GIA</p>
+              <p>National Cinema Center</p>
+            </div>
+            <nav class="header-nav-links">
+              <a href="../pages/homepages.html">Trang chủ</a>
+              <a href="../pages/calender.html">Lịch chiếu</a>
+              <a href="../pages/news.html">Tin tức</a>
+              <a href="../pages/promotions.html">Khuyến mãi</a>
+              <a href="../pages/ticketPrice.html">Giá vé</a>
+              <a href="../pages/festival.html">Liên hoan phim</a>
+            </nav>
+          </div>
+          <div class="header-right">
+            <div id="header-buttons" class="header-buttons">
+              <button id="btn-register">Đăng ký</button>
+              <button id="btn-login">Đăng nhập</button>
+            </div>
+            <div class="menu">&#8801;</div>
+            <div id="user" class="user hidden">
+              <button id="user-btn" class="user-btn cursor-pt">
+                <i class="fa-solid fa-user">&#160;</i>User&#160;
+                <i class="fa-solid fa-caret-down"></i>
+              </button>
+              <div id="dropdown" class="dropdown hidden">
+                <a
+                  class="cursor-pt hover-cl-red"
+                  href="../pages/user_manager.html"
+                  >Thông tin cá nhân</a
+                >
+                <p id="logout" class="cursor-pt hover-cl-red" href="#">
+                  Đăng xuất
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <div class="main_head">Thông tin cá nhân</div>
+        <div class="option">
+          <button id="default_chose" class="triplet_button">
+            Tài khoản của tôi
+          </button>
+          <button class="triplet_button">Lịch sử mua vé</button>
+          <button class="triplet_button">Lịch sử điểm thưởng</button>
+        </div>
+        <form action="">
+          <div class="name">
+            <div class="column">
+              <label for="first_name">Họ</label>
+              <input
+                type="text"
+                name="first_name"
+                class="first_name"
+                placeholder="user_first_name"
+              />
+            </div>
+            <div class="column">
+              <label for="second_name">Tên</label>
+              <input
+                type="text"
+                name="second_name"
+                class="second_name"
+                placeholder="user_second_name"
+              />
+            </div>
+          </div>
+          <div class="personal_info">
+            <div class="column">
+              <label for="phone_number">Số điện thoại</label>
+              <input
+                type="text"
+                name="phone_number"
+                class="phone_number"
+                placeholder="user_phone_number"
+              />
+            </div>
+            <div class="column">
+              <label for="address">Địa chỉ</label>
+              <input
+                type="address"
+                name="address"
+                class="address"
+                placeholder="user_address"
+              />
+            </div>
+          </div>
+          <div class="cant_change-info">
+            <div class="column">
+              <label for="user_account_name">Tên đăng nhập</label>
+              <input
+                type="text"
+                name="user_account_name"
+                class="user_account_name"
+                placeholder="user_account_name"
+                disabled
+              />
+            </div>
+            <div class="column">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                name="email"
+                class="email"
+                placeholder="user_email"
+                disabled
+              />
+            </div>
+          </div>
+        </form>
+        <table style="display: none" class="paid_ticket_history">
+          <thead>
+            <tr>
+              <th>Ngày giao dịch</th>
+              <th>Tên phim</th>
+              <th>Số vé</th>
+              <th>Số tiền</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4">không có dữ liệu</td>
+            </tr>
+          </tfoot>
+        </table>
+        <table style="display: none" class="bonus_points_history">
+          <thead>
+            <tr>
+              <th>Thời gian đặt vé</th>
+              <th>Tên phim</th>
+              <th>Số vé</th>
+              <th>Điểm cộng</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4">không có dữ liệu</td>
+            </tr>
+          </tfoot>
+        </table>
+        <div class="under_buttons">
+          <button class="change_password_button">Đổi mật khẩu</button>
+          <button class="confirm_button">Lưu thông tin</button>
+        </div>
+        <form class="change_password" action="" style="display: none">
+          <div class="change_password_container">
+            <p class="change_password_title">
+              Đổi mật khẩu <span class="x_icon">&#10005;</span>
+            </p>
+            <div class="column">
+              <label for="recent_password">Mật khẩu hiện tại</label>
+              <input
+                type="password"
+                name="recent_password"
+                class="recent_password"
+                placeholder="Mật khẩu hiện tại"
+              />
+            </div>
+            <div class="column">
+              <label for="new_pasword">Mật khẩu mới</label>
+              <input
+                type="password"
+                name="new_password"
+                class="new_password"
+                placeholder="Mật khẩu mới"
+              />
+            </div>
+            <div class="column">
+              <label for="confirm_new_password">Xác nhận mật khẩu mới</label>
+              <input
+                type="password"
+                name="confirm_new_password"
+                class="confirm_new_password"
+                placeholder="Xác nhận mật khẩu mới"
+              />
+            </div>
+            <button class="confirm submit_password">Xác nhận</button>
+          </div>
+        </form>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-nav-links">
+          <a href="../pages/policy.html">Chính sách</a>
+          <a href="../pages/calender.html">Lịch chiếu</a>
+          <a href="../pages/news.html">Tin tức</a>
+          <a href="../pages/ticketPrice.html">Giá vé</a>
+          <a href="">Hỏi đáp</a>
+          <a href="">Liên hệ</a>
+        </div>
+        <div class="footer-link">
+          <div class="social">
+            <a href="">
+              <img
+                class="social_apps"
+                src="../assets/images/footer-link-fb.png"
+                alt=""
+              />
+            </a>
+            <a href="">
+              <img
+                class="social_apps"
+                src="../assets/images/footer-link-zl.png"
+                alt=""
+              />
+            </a>
+            <a href="">
+              <img
+                class="social_apps"
+                src="../assets/images/footer-link-ytb.png"
+                alt=""
+              />
+            </a>
+          </div>
+          <div class="app">
+            <a href="">
+              <img
+                class="bigger_img"
+                src="../assets/images/footer-app-ggplay.png"
+                alt=""
+              />
+            </a>
+            <a href="">
+              <img
+                class="bigger_img"
+                src="../assets/images/footer-app-appstore.png"
+                alt=""
+              />
+            </a>
+            <a href="">
+              <img
+                class="bigger_img"
+                src="../assets/images/footer-app-certification.png"
+                alt=""
+              />
+            </a>
+          </div>
+        </div>
+        <div class="footer-text">
+          <p>Cơ quan chủ quản: BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH</p>
+          <p>Bản quyền thuộc Trung tâm Chiếu phim Quốc gia.</p>
+          <p>
+            Giấy phép số: 224/GP-TTĐT ngày 31/08/2010-Chịu trách nhiệm: Vũ Đức
+            Tùng-Giám đốc.
+          </p>
+          <p>
+            Địa chỉ:87 Láng Hạ, Quận Ba Đình, Tp.Hà Nội - Điện thoại:
+            024.35141791
+          </p>
+          <p>&#169;2023 By NCC - All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <script src="../js/user_manager.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

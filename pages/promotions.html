@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trung tâm chiếu phim quốc gia</title>
+    <link rel="stylesheet" href="../css/promotions.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../assets/images/favicon_io/favicon.ico"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="header-content">
+          <div class="header-left">
+            <div class="header-logo"></div>
+            <div class="header-text">
+              <p>TRUNG TÂM CHIẾU PHIM QUỐC GIA</p>
+              <p>National Cinema Center</p>
+            </div>
+            <nav class="header-nav-links">
+              <a href="../pages/homepages.html">Trang chủ</a>
+              <a href="../pages/calender.html">Lịch chiếu</a>
+              <a href="../pages/news.html">Tin tức</a>
+              <a href="../pages/promotions.html">Khuyến mãi</a>
+              <a href="../pages/ticketPrice.html">Giá vé</a>
+              <a href="../pages/festival.html">Liên hoan phim</a>
+            </nav>
+          </div>
+          <div class="header-right">
+            <div id="header-buttons" class="header-buttons">
+              <button id="btn-register">Đăng ký</button>
+              <button id="btn-login">Đăng nhập</button>
+            </div>
+            <div class="menu">&#8801;</div>
+            <div id="user" class="user hidden">
+              <button id="user-btn" class="user-btn cursor-pt">
+                <i class="fa-solid fa-user">&#160;</i>User&#160;
+                <i class="fa-solid fa-caret-down"></i>
+              </button>
+              <div id="dropdown" class="dropdown hidden">
+                <a
+                  class="cursor-pt hover-cl-red"
+                  href="../pages/user_manager.html"
+                  >Thông tin cá nhân</a
+                >
+                <p id="logout" class="cursor-pt hover-cl-red" href="#">
+                  Đăng xuất
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <main class="main">
+        <div class="main-title">
+          <h2>Khuyến Mãi</h2>
+        </div>
+        <div id="promos-list" class="news-container"></div>
+        <div class="pagination">
+          <button id="btn-prev">Quay lại</button>
+          <button id="btn-next">Tiếp theo</button>
+        </div>
+      </main>
+      <footer class="footer">
+        <div class="footer-nav-links">
+          <a href="../pages/policy.html">Chính sách</a>
+          <a href="../pages/calender.html">Lịch chiếu</a>
+          <a href="../pages/news.html">Tin tức</a>
+          <a href="../pages/ticketPrice.html">Giá vé</a>
+          <a href="">Hỏi đáp</a>
+          <a href="">Liên hệ</a>
+        </div>
+        <div class="footer-link">
+          <div class="social">
+            <a href="https://www.facebook.com/chieuphimquocgiavn/">
+              <img src="../assets/images/footer-link-fb.png" alt="" />
+            </a>
+            <a href="https://oa.zalo.me/ttcpqg">
+              <img src="../assets/images/footer-link-zl.png" alt="" />
+            </a>
+            <a href="https://www.youtube.com/@TrungtamChieuphimQuocgiaNCC">
+              <img src="../assets/images/footer-link-ytb.png" alt="" />
+            </a>
+          </div>
+          <div class="app">
+            <a
+              href="https://play.google.com/store/apps/details?id=vn.com.chieuphimquocgia.app&hl=en_US&pli=1"
+            >
+              <img src="../assets/images/footer-app-ggplay.png" alt="" />
+            </a>
+            <a
+              href="https://apps.apple.com/vn/app/chi%E1%BA%BFu-phim-qu%E1%BB%91c-gia-ncc/id6446946150"
+            >
+              <img src="../assets/images/footer-app-appstore.png" alt="" />
+            </a>
+            <a
+              href="http://online.gov.vn/Home/WebDetails/4519?AspxAutoDetectCookieSupport=1"
+            >
+              <img src="../assets/images/footer-app-certification.png" alt="" />
+            </a>
+          </div>
+        </div>
+        <div class="footer-text">
+          <p>Cơ quan chủ quản: BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH</p>
+          <p>Bản quyền thuộc Trung tâm Chiếu phim Quốc gia.</p>
+          <p>
+            Giấy phép số: 224/GP-TTĐT ngày 31/08/2010-Chịu trách nhiệm: Vũ Đức
+            Tùng-Giám đốc.
+          </p>
+          <p>
+            Địa chỉ:87 Láng Hạ, Quận Ba Đình, Tp.Hà Nội - Điện thoại:
+            024.35141791
+          </p>
+          <p>&#169;2023 By NCC - All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <script src="../js/promotions.js"></script>
+  </body>
+</html>

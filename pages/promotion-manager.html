@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý Khuyến Mãi</title>
+    <link rel="stylesheet" href="../css/promotion-manager.css">
+    <link rel="stylesheet" href="../css/reset.css">
+</head>
+<body>
+    <div class="sidebar">
+    <h2>🎬 MovieAdmin</h2>
+    <ul>
+      <li><a href="../pages/dashboard.html">Trang chủ</a></li>
+      <li><a href="../pages/movie.html">Phim</a></li>
+      <li><a href="../pages/schedule.html">Lịch chiếu</a></li>
+      <li><a href="../pages/promotion-manager.html">Khuyến mãi</a></li>
+      <li><a href="../pages/events.html">Sự kiện</a></li>
+      <li><a href="../pages/festival-manager.html">Lễ hội</a></li>
+      <li><a href="../pages/settings.html">Cài đặt</a></li>
+    </ul>
+  </div>
+
+    <div class="main">
+        <div class="header">
+            <h1>Quản Lý Khuyến Mãi</h1>
+            <div class="controls">
+                <input type="text" placeholder="Tìm kiếm...">
+                <button class="add-button">+ Thêm Khuyến Mãi</button>
+            </div>
+        </div>
+
+        <table class="movie-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>ID</th>
+                    <th>Tên Khuyến Mãi</th>
+                    <th>Nội dung Khuyến Mãi</th>
+                    <th>Hình Ảnh</th>
+                    <th>Ngày Áp Dụng</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div class="pagination">
+            <button id="prevBtn">Previous</button>
+            <button class="active" data-page="1">1</button>
+            <button data-page="2">2</button>
+            <button data-page="3">3</button>
+            <button id="nextBtn">Next</button>
+        </div>
+    </div>
+
+    <div id="movieModal" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2 id="modalTitle">Thêm Khuyến Mãi</h2>
+            <form id="movieForm">
+                <div class="form-group">
+                    <label for="movieId">ID</label>
+                    <input type="text" id="movieId" readonly>
+                    <span class="error-message" id="movieIdError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="promotionName">Tên Khuyến Mãi</label>
+                    <input type="text" id="promotionName">
+                    <span class="error-message" id="promotionNameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="promotionContent">Nội dung Khuyến Mãi</label>
+                    <textarea id="promotionContent"></textarea>
+                    <span class="error-message" id="promotionContentError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="selectedDate">Ngày Áp Dụng</label>
+                    <input type="date" id="selectedDate">
+                    <span class="error-message" id="selectedDateError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="movieFile">Hình Ảnh</label>
+                    <input type="file" id="movieFile" accept=".jpg,.jpeg,.png">
+                    <span class="error-message" id="movieFileError"></span>
+                </div>
+                <button type="submit" id="submitBtn">Lưu</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="deleteModal" class="modal">
+        <div class="modal-content delete-modal-content">
+            <span class="close delete-close">×</span>
+            <h2>Xác Nhận Xóa</h2>
+            <p>Bạn có chắc chắn muốn xóa khuyến mãi <span id="deleteMovieName"></span>?</p>
+            <div class="delete-actions">
+                <button id="confirmDelete">Xóa</button>
+                <button id="cancelDelete">Hủy</button>
+            </div>
+        </div>
+    </div>
+    <script src="../js/promotion-manager.js"></script>
+</body>
+</html>

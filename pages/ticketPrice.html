@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trung tâm chiếu phim quốc gia</title>
+    <link rel="stylesheet" href="../css/ticketPrice.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../assets/images/favicon_io/favicon.ico"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="header-content">
+          <div class="header-left">
+            <div class="header-logo"></div>
+            <div class="header-text">
+              <p>TRUNG TÂM CHIẾU PHIM QUỐC GIA</p>
+              <p>National Cinema Center</p>
+            </div>
+            <nav class="header-nav-links">
+              <a href="../pages/homepages.html">Trang chủ</a>
+              <a href="../pages/calender.html">Lịch chiếu</a>
+              <a href="../pages/news.html">Tin tức</a>
+              <a href="../pages/promotions.html">Khuyến mãi</a>
+              <a href="../pages/ticketPrice.html">Giá vé</a>
+              <a href="../pages/festival.html">Liên hoan phim</a>
+            </nav>
+          </div>
+          <div class="header-right">
+            <div id="header-buttons" class="header-buttons">
+              <button id="btn-register">Đăng ký</button>
+              <button id="btn-login">Đăng nhập</button>
+            </div>
+            <div class="menu">&#8801;</div>
+            <div id="user" class="user hidden">
+              <button id="user-btn" class="user-btn cursor-pt">
+                <i class="fa-solid fa-user">&#160;</i>User&#160;
+                <i class="fa-solid fa-caret-down"></i>
+              </button>
+              <div id="dropdown" class="dropdown hidden">
+                <a
+                  class="cursor-pt hover-cl-red"
+                  href="../pages/user_manager.html"
+                  >Thông tin cá nhân</a
+                >
+                <p id="logout" class="cursor-pt hover-cl-red" href="#">
+                  Đăng xuất
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <div class="main_title">
+          <div class="big">Giá vé</div>
+          <div class="small">(Áp dụng từ ngày 01/06/2023)</div>
+        </div>
+        <table>
+          <caption class="price_title">
+            1. GIÁ VÉ XEM PHIM 2D
+          </caption>
+          <tr>
+            <th>&#160;</th>
+            <th colspan="3" class="gray">
+              Từ thứ 2 đến thứ 5
+              <br />
+              From Monday to Thursday
+            </th>
+            <th colspan="3" class="gray">
+              Thứ 6, 7, CN và ngày Lễ <br />
+              Friday, Saturday, Sunday & public holiday
+            </th>
+          </tr>
+          <tr>
+            <td class="align_left gray">Thời gian</td>
+            <td class="gray">
+              Ghế thường <br />
+              Standard
+            </td>
+            <td class="vip">
+              Ghế VIP <br />
+              VIP
+            </td>
+            <td class="sweetbox">
+              Ghế đôi <br />
+              Sweetbox
+            </td>
+            <td class="gray">
+              Ghế thường <br />
+              Standard
+            </td>
+            <td class="vip">
+              Ghế VIP <br />
+              VIP
+            </td>
+            <td class="sweetbox">
+              Ghế đôi <br />
+              Sweetbox
+            </td>
+          </tr>
+          <tr>
+            <td class="align_left">
+              Trước 12h <br />
+              Before 12PM
+            </td>
+            <td>55.000đ</td>
+            <td class="vip">65.000đ</td>
+            <td class="sweetbox">140.000đ</td>
+            <td>70.000đ</td>
+            <td class="vip">80.000đ</td>
+            <td class="sweetbox">170.000đ</td>
+          </tr>
+          <tr>
+            <td class="align_left">
+              Từ 12:00 đến trước 17:00 <br />
+              From 5PM to before 11:00PM
+            </td>
+            <td>70.000đ</td>
+            <td class="vip">75.000đ</td>
+            <td class="sweetbox">160.000đ</td>
+            <td>80.000đ</td>
+            <td class="vip">85.000đ</td>
+            <td class="sweetbox">180.000đ</td>
+          </tr>
+          <tr>
+            <td class="align_left">
+              Từ 17:00 đến trước 23:00 <br />
+              From 5PM to before 11:00PM
+            </td>
+            <td>80.000đ</td>
+            <td class="vip">85.000đ</td>
+            <td class="sweetbox">180.000đ</td>
+            <td>90.000đ</td>
+            <td class="vip">95.000đ</td>
+            <td class="sweetbox">200.000đ</td>
+          </tr>
+          <tr>
+            <td class="align_left">
+              Từ 23:00 <br />
+              From 11:00PM
+            </td>
+            <td>65.000đ</td>
+            <td class="vip">70.000đ</td>
+            <td class="sweetbox">150.000đ</td>
+            <td>75.000đ</td>
+            <td class="vip">80.000đ</td>
+            <td class="sweetbox">170.000đ</td>
+          </tr>
+          <caption class="ps" style="caption-side: bottom">
+            * Đối với phim có thời lượng từ 150 phút trở lên: phụ thu 10.000 VNĐ
+            / vé
+          </caption>
+        </table>
+        <br />
+        <table>
+          <caption class="price_title">
+            2. GIÁ VÉ XEM PHIM 3D
+          </caption>
+          <tr>
+            <th>&#160;</th>
+            <th colspan="3">
+              Từ thứ 2 đến thứ 5 <br />
+              From Monday to Thursday
+            </th>
+            <th colspan="3">
+              Thứ 6, 7, CN và ngày Lễ <br />
+              Friday, Saturday, Sunday & public holiday
+            </th>
+          </tr>
+          <tr>
+            <td class="align_left gray">Thời gian</td>
+            <td class="gray">
+              Ghế thường <br />
+              Standard
+            </td>
+            <td class="vip">
+              Ghế VIP <br />
+              VIP
+            </td>
+            <td class="sweetbox">
+              Ghế đôi <br />
+              Sweetbox
+            </td>
+            <td class="gray">
+              Ghế thường <br />
+              Standard
+            </td>
+            <td class="vip">
+              Ghế VIP <br />
+              VIP
+            </td>
+            <td class="sweetbox">
+              Ghế đôi <br />
+              Sweetbox
+            </td>
+          </tr>
+          <tr>
+            <td class="align_left">
+              Trước 12h <br />
+              Before 12PM
+            </td>
+            <td>60.000đ</td>
+            <td class="vip">80.000đ</td>
+            <td class="sweetbox">160.000đ</td>
+            <td>80.000đ</td>
+            <td class="vip">100.000đ</td>
+            <td class="sweetbox">200.000đ</td>
+          </tr>
+          <tr>
+            <td class="align_left">
+              Từ 12:00 đến trước 17:00 <br />
+              From 5PM to before 11:00PM
+            </td>
+            <td>80.000đ</td>
+            <td class="vip">90.000đ</td>
+            <td class="sweetbox">180.000đ</td>
+            <td>100.000đ</td>
+            <td class="vip">110.000đ</td>
+            <td class="sweetbox">220.000đ</td>
+          </tr>
+          <tr>
+            <td class="align_left">
+              Từ 17:00 đến trước 23:00 <br />
+              From 5PM to before 11:00PM
+            </td>
+            <td>100.000đ</td>
+            <td class="vip">110.000đ</td>
+            <td class="sweetbox">220.000đ</td>
+            <td>130.000đ</td>
+            <td class="vip">140.000đ</td>
+            <td class="sweetbox">280.000đ</td>
+          </tr>
+          <tr>
+            <td class="align_left">
+              Từ 23:00 <br />
+              From 11:00PM
+            </td>
+            <td>100.000đ</td>
+            <td class="vip">110.000đ</td>
+            <td class="sweetbox">220.000đ</td>
+            <td>120.000đ</td>
+            <td class="vip">130.000đ</td>
+            <td class="sweetbox">260.000đ</td>
+          </tr>
+          <caption class="ps" style="caption-side: bottom">
+            * Đối với phim có thời lượng từ 150 phút trở lên: phụ thu 10.000 VNĐ
+            / vé
+          </caption>
+        </table>
+        <div class="underTable">
+          <div class="specialUsers">
+            <h3>
+              * Giá vé đối với các đối tượng khán giả ưu tiên (khi trực tiếp sử
+              dụng dịch vụ xem phim tại rạp chiếu phim):
+            </h3>
+            <ul>
+              <li>
+                Giảm 20% giá vé theo qui định đối với: Trẻ em (người dưới 16
+                tuổi), người cao tuổi (công dân Việt Nam từ đủ 60 tuổi trở lên),
+                người có công với cách mạng, người có hoàn cảnh đặc biệt khó
+                khăn.
+              </li>
+              <li>
+                Giảm 50% giá vé theo qui định đối với: Người khuyết tật nặng.
+              </li>
+              <li>
+                Giảm giá vé 100% đối với: Người khuyết tật đặc biệt nặng, trẻ em
+                dưới 0.7m đi kèm với người lớn.
+              </li>
+            </ul>
+            <div class="condition">
+              <h3 class="italic">Điều kiện:</h3>
+              <ul>
+                <li>
+                  Chỉ áp dụng khi mua vé tại quầy (không áp dụng khi mua
+                  online).
+                </li>
+                <li>
+                  Các đối tượng khán giả trên phải xuất trình giấy tờ chứng minh
+                  khi mua vé xem phim và trước khi vào phòng chiếu. Cụ thể:
+                </li>
+                <ul class="smaller_ul">
+                  <li class="smaller_li">
+                    - Trẻ em (trường hợp trẻ em từ 14-16 tuổi), người cao tuổi:
+                    xuất trình "Căn cước công dân".
+                  </li>
+                  <li class="smaller_li">
+                    - Người có công với cách mạng: xuất trình giấy xác nhận theo
+                    quy định.
+                  </li>
+                  <li class="smaller_li">
+                    - Người có hoàn cảnh đặc biệt khó khăn: xuất trình "Giấy
+                    chứng nhận hộ nghèo".
+                  </li>
+                  <li class="smaller_li">
+                    - Người khuyết tật: xuất trình "Giấy xác nhận khuyết tật".
+                  </li>
+                </ul>
+              </ul>
+            </div>
+          </div>
+
+          <h3>
+            * Ưu đãi cho học sinh, sinh viên từ 22 tuổi trở xuống: Đồng
+            giá 55.000đ /vé 2D cho tất cả các suất chiếu phim từ Thứ 2 đến Thứ 6
+            (chỉ áp dụng cho hình thức mua vé trực tiếp tại quầy, không áp dụng
+            với ghế đôi; Mỗi thẻ được mua 1 vé/ngày và vui lòng xuất trình thẻ
+            U22 kèm thẻ HSSV khi mua vé)
+          </h3>
+
+          <h3>
+            * Khán giả nghiêm túc thực hiện xem phim đúng độ tuổi theo phân loại
+            phim: P, K, T13, T16, T18, C. (Trường hợp vi phạm sẽ xử phạt theo
+            Quy định tại Nghị định 128/2022/NĐ-CP ngày 30/12/2022).
+          </h3>
+
+          <h3>
+            * Không bán vé cho trẻ em dưới 13 tuổi đối với các suất chiếu phim
+            kết thúc sau 22h00 và không bán vé cho trẻ em dưới 16 tuổi đối với
+            các suất chiếu phim kết thúc sau 23h00.
+          </h3>
+
+          <div class="ticketPriceCondition">
+            <h3>* Áp dụng giá vé ngày Lễ, Tết cho các ngày:</h3>
+            <ul>
+              <li>
+                Các ngày nghỉ Lễ, Tết theo quy định của nhà nước: Tết Nguyên
+                Đán, Tết Dương Lịch, ngày Giỗ Tổ Hùng Vương 10/3 AL, ngày 30/4,
+                1/5, 2/9.
+              </li>
+              <li>Các ngày: 14/2, 8/3, 24/12.</li>
+              <li>
+                Các ngày nghỉ Lễ, Tết theo quy định của nhà nước: Tết Nguyên
+                Đán, Tết Dương Lịch, ngày Giỗ Tổ Hùng Vương 10/3 AL, ngày 30/4,
+                1/5, 2/9. Các ngày: 14/2, 8/3, 24/12. Các ngày: Nghỉ bù do nghỉ
+                Lễ, Tết trùng vào thứ 7, Chủ Nhật.
+              </li>
+            </ul>
+          </div>
+
+          <h3>
+            * Không áp dụng các chế độ ưu đãi, các chương trình khuyến mại khác
+            vào các ngày 20/10, 20/11, Halloween 31/10, các ngày Lễ, Tết, suất
+            chiếu sớm và suất chiếu đặc biệt.
+          </h3>
+
+          <h3>
+            * Mua vé xem phim tập thẻ, hợp đồng khoán gọn: Phòng chiếu phim -
+            (024) 35148647.
+          </h3>
+
+          <h3>
+            * Thuê phòng tổ chức Hội nghị, làm văn phòng, quảng cáo và các dịch
+            vụ khác: Phòng Dịch vụ - (024) 35142856
+          </h3>
+
+          <p>
+            ĐỀ NGHỊ QUÝ KHÁN GIẢ LƯU Ý KHI MUA VÉ XEM PHIM (ĐẶC BIỆT KHI MUA VÉ
+            ONLINE). TTCPQG KHÔNG CHẤP NHẬN HOÀN TIỀN HOẶC ĐỔI VÉ ĐÃ THANH TOÁN
+            THÀNH CÔNG KHI MUA VÉ ONLINE VÀ VÉ MUA SAI QUY ĐỊNH TẠI QUẦY VÉ.
+          </p>
+
+          <p>
+            Rất mong Quý khán giả phối hợp thực hiện. Xin trân trọng cảm ơn!
+          </p>
+
+          <div class="specialUsers">
+            <h3>
+              * Ticket pricing policy for priority audiences watching movies at
+              the cinema:
+            </h3>
+            <ul>
+              <li>
+                Discount 20% on ticket price for: Children and teenagers (under
+                16 years old), elderly people (Vietnamese citizens aged from 60
+                years old), revolutionary contributors, people with difficult
+                living conditions.
+              </li>
+              <li>
+                Discount 50% on ticket price as regulations for: People with
+                severe disabilities.
+              </li>
+              <li>
+                Discount 100% on ticket price for: People with particularly
+                severe disabilities; Children under 0.7m accompanied by adults.
+              </li>
+            </ul>
+          </div>
+
+          <div class="condition">
+            <h3 class="italic">Condition:</h3>
+            <ul>
+              <li>
+                Only applicable when buying tickets at the counter (not
+                applicable for online tickets).
+              </li>
+              <li>
+                The above-mentioned audiences must present Identification
+                Documents when buying movie tickets and before entering the
+                screening room. Particularly:
+              </li>
+              <ul class="smaller_ul">
+                <li class="smaller_li">
+                  - Teenagers (14-16 years old), elderly people: must present
+                  "ID card".
+                </li>
+                <li class="smaller_li">
+                  - Revolutionary contributors: must present a certificate as
+                  prescribed.
+                </li>
+                <li class="smaller_li">
+                  - People with difficult living conditions: must present
+                  "Certificate of Poor Household".
+                </li>
+                <li class="smaller_li">
+                  - People with disabilities: must present "Certificate of
+                  Disability".
+                </li>
+              </ul>
+            </ul>
+          </div>
+
+          <h3>
+            * Special promotion for student who is 22 years old and under: From
+            Monday to Friday 55.000đ/2D ticket for all slot times (only apply
+            for direct purchase at the ticket stall, one student card can buy
+            one ticket/day, student should show their U22 and student cards to
+            get this priority).
+          </h3>
+
+          <h3>
+            * Strict implementation of audience classification according to
+            their ages: P, K, T13, T16, T18, C. (Violation will be sanctioned
+            according to the provisions of Decree 128/2022/ND-CP dated on
+            December 30, 2022).
+          </h3>
+
+          <h3>
+            * Tickets for movies ending after 22:00 are not sold to teenagers
+            under 13 years old and tickets for movies ending after 23:00 are not
+            sold to teenagers under 16 years old.
+          </h3>
+
+          <h3>* Holiday price is applied on:</h3>
+          <ul>
+            <li>
+              The public holidays as prescribed by state: New year, Lunar new
+              year, Hung's King festival (March 10th - lunar calender), April
+              30th, May 1st, September 2nd.
+            </li>
+            <li>Days: Valentine, Women's Day, Noel.</li>
+            <li>
+              Compensatory days off due to holidays coinciding with Saturday and
+              Sunday.
+            </li>
+          </ul>
+
+          <h3>
+            * Do not apply preferential programs and different promotional ones
+            in the day 20/10, 20/11, Halloween 31/10, holidays, sneak show and
+            special show.
+          </h3>
+
+          <p>
+            VALUED AUDIENCES PLEASE TAKE INTO CONSIDERATION WHEN BUYING MOVIE
+            TICKETS (ESPECIALLY FOR ONLINE TICKETS). THE NATIONAL CINEMA CENTER
+            DOES NOT ACCEPT REFUNDS OR EXCHANGES OF SUCCESSFULLY PAID TICKETS
+            (ONLINE TICKETS AND INCORRECTLY PURCHASED TICKETS AT THE COUNTER)
+          </p>
+
+          <p>Thank you for your valued cooperation. Best Regards!</p>
+
+          <p>----------------------------------------------------------</p>
+
+          <div class="nearFooter">
+            <p>-  Mua vé xem phim tập thể, hợp đồng khoán gọn: </p>
+            <h3 class="italic">Phòng Chiếu phim - (024) 35148647</h3>
+
+            <p>
+              -  Thuê phòng tổ chức Hội nghị, làm văn phòng, quảng cáo và các
+              dịch vụ khác:  
+            </p>
+            <h3>Phòng Dịch vụ - (024) 35142856 </h3>
+
+            <h3>.TTCPQG</h3>
+          </div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-nav-links">
+          <a href="../pages/policy.html">Chính sách</a>
+          <a href="../pages/calender.html">Lịch chiếu</a>
+          <a href="../pages/news.html">Tin tức</a>
+          <a href="">Giá vé</a>
+          <a href="">Hỏi đáp</a>
+          <a href="">Liên hệ</a>
+        </div>
+        <div class="footer-link">
+          <div class="social">
+            <a href="">
+              <img
+                class="social_apps"
+                src="../assets/images/footer-link-fb.png"
+                alt=""
+              />
+            </a>
+            <a href="">
+              <img
+                class="social_apps"
+                src="../assets/images/footer-link-zl.png"
+                alt=""
+              />
+            </a>
+            <a href="">
+              <img
+                class="social_apps"
+                src="../assets/images/footer-link-ytb.png"
+                alt=""
+              />
+            </a>
+          </div>
+          <div class="app">
+            <a href="">
+              <img
+                class="bigger_img"
+                src="../assets/images/footer-app-ggplay.png"
+                alt=""
+              />
+            </a>
+            <a href="">
+              <img
+                class="bigger_img"
+                src="../assets/images/footer-app-appstore.png"
+                alt=""
+              />
+            </a>
+            <a href="">
+              <img
+                class="bigger_img"
+                src="../assets/images/footer-app-certification.png"
+                alt=""
+              />
+            </a>
+          </div>
+        </div>
+        <div class="footer-text">
+          <p>Cơ quan chủ quản: BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH</p>
+          <p>Bản quyền thuộc Trung tâm Chiếu phim Quốc gia.</p>
+          <p>
+            Giấy phép số: 224/GP-TTĐT ngày 31/08/2010-Chịu trách nhiệm: Vũ Đức
+            Tùng-Giám đốc.
+          </p>
+          <p>
+            Địa chỉ:87 Láng Hạ, Quận Ba Đình, Tp.Hà Nội - Điện thoại:
+            024.35141791
+          </p>
+          <p>&#169;2023 By NCC - All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <script src="../js/festival_details.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

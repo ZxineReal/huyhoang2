@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trung tâm chiếu phim quốc gia</title>
+    <link rel="stylesheet" href="../css/payment.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../assets/images/favicon_io/favicon.ico"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="header-content">
+          <div class="header-left">
+            <div class="header-logo"></div>
+            <div class="header-text">
+              <p>TRUNG TÂM CHIẾU PHIM QUỐC GIA</p>
+              <p>National Cinema Center</p>
+            </div>
+            <nav class="header-nav-links">
+              <a href="../pages/homepages.html">Trang chủ</a>
+              <a href="../pages/calender.html">Lịch chiếu</a>
+              <a href="../pages/news.html">Tin tức</a>
+              <a href="../pages/promotions.html">Khuyến mãi</a>
+              <a href="../pages/ticketPrice.html">Giá vé</a>
+              <a href="../pages/festival.html">Liên hoan phim</a>
+            </nav>
+          </div>
+          <div class="header-right">
+            <div id="header-buttons" class="header-buttons">
+              <button id="btn-register">Đăng ký</button>
+              <button id="btn-login">Đăng nhập</button>
+            </div>
+            <div class="menu">&#8801;</div>
+            <div id="user" class="user hidden">
+              <button id="user-btn" class="user-btn cursor-pt">
+                <i class="fa-solid fa-user">&#160;</i>User&#160;
+                <i class="fa-solid fa-caret-down"></i>
+              </button>
+              <div id="dropdown" class="dropdown hidden">
+                <a
+                  class="cursor-pt hover-cl-red"
+                  href="../pages/user_manager.html"
+                  >Thông tin cá nhân</a
+                >
+                <p id="logout" class="cursor-pt hover-cl-red" href="#">
+                  Đăng xuất
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+  <main class="container">
+  <div class="payment-layout">
+    <div class="left-column">
+      <div class="thong-tin-phim">
+        <h3>Thông tin phim</h3>
+        <div class="info-grid">
+          <div>
+            <p><strong>Phim</strong><br/><span id="movie-name">Đang tải...</span></p>
+            <p><strong>Ngày giờ chiếu</strong><br/><span class="highlight" id="showtime">Đang tải...</span></p>
+            <p><strong>Định dạng</strong><br/>2D</p>
+          </div>
+          <div>
+            <p><strong>Ghế</strong><br/><span class="highlight" id="seats">Đang tải...</span></p>
+            <p><strong>Phòng chiếu</strong><br/>12</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="thong-tin-thanh-toan">
+        <h3>Thông tin thanh toán</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Danh mục</th>
+              <th>Số lượng</th>
+              <th>Tổng tiền</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td id="seat-category">Đang tải...</td>
+              <td id="seat-count">0</td>
+              <td id="total-price">0đ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="right-column">
+      <div class="phuong-thuc">
+        <h3>Phương thức thanh toán</h3>
+        <div class="methods">
+          <label>
+            <input type="radio" name="pttt" checked />
+            <img src="/assets/images/vietqr 1.png" alt="VietQR Logo" class="payment-logo" />
+            VietQR
+          </label>
+          <label>
+            <input type="radio" name="pttt" />
+            <img src="/assets/images/vnpay 1.png" alt="VNPAY Logo" class="payment-logo" />
+            VNPAY
+          </label>
+          <label>
+            <input type="radio" name="pttt" />
+            <img src="/assets/images/viettel1 1.png" alt="Viettel Money Logo" class="payment-logo" />
+            Viettel Money
+          </label>
+          <label>
+            <input type="radio" name="pttt" />
+            <img src="/assets/images/payoo 1.png" alt="Payoo Logo" class="payment-logo" />
+            Payoo
+          </label>
+        </div>
+        <div class="chi-phi">
+          <h3>Chi phí</h3>
+          <div class="cost-item">
+            <span>Thanh toán</span>
+            <span id="payment-amount">0đ</span>
+          </div>
+          <div class="cost-item">
+            <span>Phí</span>
+            <span>0đ</span>
+          </div>
+          <div class="cost-item tong-cong">
+            <span>Tổng cộng</span>
+            <span id="total-amount">0đ</span>
+          </div>
+          <button class="btn-thanhtoan" onclick="window.location.href='../pages/payment_success.html';">Thanh toán</button>
+          <a href="../pages/choose_ticket.html" class="btn-quaylai">Quay lại</a>
+          <p class="luu-y">
+            <strong>Lưu ý:</strong> Không mua vé cho trẻ em dưới 13 tuổi đối với các suất chiếu phim kết thúc sau 22h00 và không mua vé cho trẻ em dưới 16 tuổi đối với các suất chiếu phim kết thúc sau 23h00.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="../pages/policy.html">Chính sách</a>
+      <a href="../pages/calender.html">Lịch chiếu</a>
+      <a href="../pages/news.html">Tin tức</a>
+      <a href="../pages/ticketPrice.html">Giá vé</a>
+      <a href="#">Hỏi đáp</a>
+      <a href="#">Liên hệ</a>
+    </div>
+  
+    <div class="footer-icons">
+      <img src="/assets/icons/facebook.png" alt="Facebook">
+      <img src="/assets/icons/zalo.png" alt="Zalo">
+      <img src="/assets/icons/youtube.png" alt="YouTube">
+      <img src="/assets/icons/GG Play.png" alt="Google Play">
+      <img src="/assets/icons/App store.png" alt="App Store">
+      <img src="/assets/icons/Copyright.png" alt="Bộ Công Thương">
+    </div>
+  
+    <div class="footer-text">
+      <p>Cơ quan chủ quản: <strong>BỘ VĂN HÓA, THỂ THAO VÀ DU LỊCH</strong></p>
+      <p>Bản quyền thuộc Trung tâm Chiếu phim Quốc gia.</p>
+      <p>Giấy phép số: 224/GP-TTĐT ngày 31/8/2010 - Chịu trách nhiệm: Vũ Đức Tùng - Giám đốc.</p>
+      <p>Địa chỉ: 87 Láng Hạ, Quận Ba Đình, Tp. Hà Nội - Điện thoại: 024.35141791</p>
+      <p class="copyright">© 2023 By NCC - All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="../js/payment.js"></script>
+  
+</body>
+</html>

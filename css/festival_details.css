@@ -1,0 +1,299 @@
+* {
+  font-family: "Montserrat", sans-serif;
+}
+
+.container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #10141b;
+}
+
+.header {
+  padding: 16px 80px;
+  height: 80px;
+  display: flex;
+  background-color: #0b0d13;
+  top: 0;
+}
+
+.header-content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-left {
+  display: flex;
+  gap: 56px;
+  align-items: center;
+}
+
+.header-logo {
+  background-image: url(../assets/images/header-logo.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 70px;
+  height: 50px;
+}
+
+.header-text {
+  color: white;
+  display: none;
+}
+
+.header-nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.header-nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.header-nav-links a:nth-child(6) {
+  color: #ef4444;
+}
+
+.header-nav-links a:hover {
+  color: #ef4444;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 16px;
+  height: 40px;
+}
+
+.header-buttons button {
+  border-radius: 9999px;
+  color: white;
+  padding: 0 33px;
+  cursor: pointer;
+  transition: all 0.15s linear;
+}
+
+.header-buttons button:hover {
+  font-weight: 600;
+  transform: translateY(-2px);
+}
+
+#btn-register {
+  border: 1px solid white;
+  background-color: #10141b;
+}
+
+#btn-login {
+  border: transparent;
+  background-image: linear-gradient(to right, #e30713, #fe6969);
+}
+
+.menu {
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+  display: none;
+}
+
+.user {
+  position: relative;
+}
+
+.user-btn {
+  padding: 10px 40px;
+  border-radius: 16px;
+  background-color: #10141b;
+  border: 1px solid #10141b;
+  color: white;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #0b0d13;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 30px;
+  border-radius: 16px;
+  border: 1px solid grey;
+  gap: 10px;
+}
+
+.dropdown a {
+  text-decoration: none;
+  color: white;
+}
+
+.dropdown p {
+  color: white;
+}
+
+.cursor-pt {
+  cursor: pointer;
+}
+
+.hover-cl-red:hover {
+  color: #ef4444;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  padding: 48px 80px;
+  background-color: #10141b;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.main h2 {
+  color: white;
+}
+
+.main p {
+  color: #bbbbbb;
+}
+
+.main img {
+  width: 100%;
+}
+
+.footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #0b0d13;
+  align-items: center;
+}
+
+.footer-nav-links {
+  margin-top: 32px;
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.footer-nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+}
+
+.footer-nav-links a:hover {
+  color: #ef4444;
+}
+
+.footer-link {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-top: 42.5px;
+}
+
+.footer-link .social {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-link .app {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 26.5px;
+  margin-bottom: 31.75px;
+}
+
+.footer-text p {
+  line-height: 24px;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+  .header-buttons {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .header-nav-links {
+    display: none;
+  }
+
+  .header-text {
+    display: block;
+  }
+
+  .new {
+    width: 100%;
+  }
+
+  .footer-nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .footer-link {
+    flex-direction: column;
+  }
+
+  .user {
+    display: none;
+  }
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .header-buttons {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .header-nav-links {
+    display: none;
+  }
+
+  .header-text {
+    display: block;
+  }
+
+  .new {
+    width: 100%;
+  }
+
+  .user {
+    display: none;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+}

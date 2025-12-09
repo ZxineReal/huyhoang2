@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="../assets/images/logo.png" />
+    <title>Đăng ký</title>
+    <link rel="stylesheet" href="../css/register.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form action="">
+        <div class="head">
+          <h1 class="title">Đăng ký</h1>
+        </div>
+        <div class="name">
+          <div class="column">
+            <label for="first_name">Họ</label>
+            <input
+              type="text"
+              name="first_name"
+              class="first_name"
+              placeholder="Họ"
+            />
+            <small class="error first_name_error"></small>
+          </div>
+          <div class="column">
+            <label for="second_name">Tên</label>
+            <input
+              type="text"
+              name="second_name"
+              class="second_name"
+              placeholder="Tên"
+            />
+            <small class="error second_name_error"></small>
+          </div>
+        </div>
+        <div class="column">
+          <label for="account_name">Tên tài khoản</label>
+          <input
+            type="text"
+            name="account_name"
+            class="account_name"
+            placeholder="Tên tài khoản"
+          />
+          <small class="error account_name_error"></small>
+        </div>
+        <div class="contact_method">
+          <div class="column">
+            <label for="phone_number">Số điện thoại</label>
+            <input
+              type="text"
+              name="phone_number"
+              class="phone_number"
+              placeholder="Số điện thoại"
+            />
+            <small class="error phone_number_error"></small>
+          </div>
+          <div class="column">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              name="email"
+              class="email"
+              placeholder="Email"
+            />
+            <small class="error email_error"></small>
+          </div>
+        </div>
+        <div class="password_input">
+          <div class="column">
+            <label for="password">Mật khẩu</label>
+            <input
+              type="password"
+              name="password"
+              class="password"
+              placeholder="Mật khẩu"
+            />
+            <small class="error password_error"></small>
+          </div>
+          <div class="column">
+            <label for="confirm_password">xác nhận mật khẩu</label>
+            <input
+              type="password"
+              name="confirm_password"
+              class="confirm_password"
+              placeholder="Xác nhận mật khẩu"
+            />
+            <small class="error confirm_password_error"></small>
+          </div>
+        </div>
+        <button>Đăng ký</button>
+        <p class="wayToLogIn">
+          Bạn đã có tài khoản?<a href="./log_in.html">Đăng nhập</a>
+        </p>
+      </form>
+    </div>
+    <script src="../js/register.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

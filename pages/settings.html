@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cài đặt tài khoản</title>
+    <link rel="stylesheet" href="../css/settings.css">
+    <link rel="stylesheet" href="../css/reset.css">
+</head>
+<body>
+    <div class="sidebar">
+    <h2>🎬 MovieAdmin</h2>
+    <ul>
+      <li><a href="../pages/dashboard.html">Trang chủ</a></li>
+      <li><a href="../pages/movie.html">Phim</a></li>
+      <li><a href="../pages/schedule.html">Lịch chiếu</a></li>
+      <li><a href="../pages/promotion-manager.html">Khuyến mãi</a></li>
+      <li><a href="../pages/events.html">Sự kiện</a></li>
+      <li><a href="../pages/festival-manager.html">Lễ hội</a></li>
+      <li><a href="../pages/settings.html">Cài đặt</a></li>
+    </ul>
+  </div>
+
+    <div class="main">
+        <div class="header">
+            <h1>Cài đặt tài khoản</h1>
+        </div>
+
+        <div class="settings-content">
+            <div class="settings-section">
+                <h2>Thông tin cá nhân</h2>
+                <form id="profileForm">
+                    <div class="form-group">
+                        <label for="adminName">Tên Admin</label>
+                        <input type="text" id="adminName">
+                        <span class="error-message" id="adminNameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="adminEmail">Email</label>
+                        <input type="email" id="adminEmail">
+                        <span class="error-message" id="adminEmailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="adminPassword">Mật khẩu</label>
+                        <input type="password" id="adminPassword" readonly>
+                        <span class="error-message" id="adminPasswordError"></span>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="save-button">Lưu thay đổi</button>
+                        <button type="button" class="change-password-button">Đổi mật khẩu</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="settings-section logout-section">
+                <button class="logout-button">Đăng xuất</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="logoutModal" class="modal">
+        <div class="modal-content logout-modal-content">
+            <span class="logout-close close">×</span>
+            <h2>Xác nhận đăng xuất</h2>
+            <p>Bạn có chắc chắn muốn đăng xuất?</p>
+            <div class="logout-actions">
+                <button id="confirmLogout">Xác nhận</button>
+                <button id="cancelLogout">Hủy</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="saveModal" class="modal">
+        <div class="modal-content save-modal-content">
+            <span class="save-close close">×</span>
+            <h2>Thông báo</h2>
+            <p>Thông tin đã được cập nhật!</p>
+            <div class="save-actions">
+                <button id="confirmSave">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="changePasswordModal" class="modal">
+        <div class="modal-content">
+            <span class="change-password-close close">×</span>
+            <h2>Đổi mật khẩu</h2>
+            <form id="changePasswordForm">
+                <div class="form-group">
+                    <label for="oldPassword">Mật khẩu cũ</label>
+                    <input type="password" id="oldPassword">
+                    <span class="error-message" id="oldPasswordError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="newPassword">Mật khẩu mới</label>
+                    <input type="password" id="newPassword">
+                    <span class="error-message" id="newPasswordError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="confirmNewPassword">Xác nhận mật khẩu mới</label>
+                    <input type="password" id="confirmNewPassword">
+                    <span class="error-message" id="confirmNewPasswordError"></span>
+                </div>
+                <button type="submit" class="change-password-submit">Xác nhận đổi</button>
+            </form>
+        </div>
+    </div>
+    <script src="../js/settings.js"></script>
+</body>
+</html>

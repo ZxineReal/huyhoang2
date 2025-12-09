@@ -1,0 +1,439 @@
+* {
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #10141b;
+  color: white;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  height: 80px;
+  background-color: #0b0d13;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+}
+
+.header-content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+}
+
+.header-logo {
+  background-image: url(../assets/images/header-logo.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 70px;
+  height: 50px;
+}
+
+.header-text {
+  font-size: 16px;
+}
+
+.header-text p:first-child {
+  font-weight: 700;
+}
+
+.header-nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.header-nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.header-nav-links a.active {
+  color: #ef4444;
+}
+
+.header-nav-links a:hover {
+  color: #ef4444;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 16px;
+  height: 40px;
+}
+
+.header-buttons button {
+  border-radius: 9999px;
+  color: white;
+  padding: 0 33px;
+  cursor: pointer;
+  transition: all 0.15s linear;
+}
+
+#btn-register {
+  border: 1px solid white;
+  background-color: #10141b;
+  color: white;
+}
+
+#btn-register:hover {
+  background-color: #1a222f;
+}
+
+#btn-login {
+  border: none;
+  background-image: linear-gradient(to right, #e30713, #fe6969);
+  color: white;
+}
+
+#btn-login:hover {
+  opacity: 0.9;
+}
+
+.menu {
+  font-size: 40px;
+  cursor: pointer;
+  display: none;
+}
+
+.user {
+  position: relative;
+}
+
+.user-btn {
+  padding: 8px 24px;
+  border-radius: 16px;
+  background-color: #10141b;
+  border: 1px solid #10141b;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #0b0d13;
+  padding: 16px;
+  border-radius: 8px;
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 10;
+}
+
+.dropdown a,
+.dropdown p {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown a:hover,
+.dropdown p:hover {
+  color: #ef4444;
+}
+
+.user:hover .dropdown {
+  display: flex;
+}
+
+.hidden {
+  display: none;
+}
+
+.main {
+  flex: 1;
+}
+
+.main-content {
+  padding: 0;
+  background-color: #10141b;
+}
+
+.festival-banner {
+  position: relative;
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+.festival-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0;
+}
+
+.banner-overlay h1 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.banner-overlay p {
+  font-size: 16px;
+}
+
+.festival-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 0 80px; /* Di chuyển padding từ .main-content xuống .festival-list */
+}
+
+.festival-item {
+  display: flex;
+  gap: 24px;
+  background-color: #1a222f;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.festival-item img {
+  width: 200px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-info h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.item-info .date {
+  font-size: 14px;
+  color: #ef4444;
+  margin-bottom: 8px;
+}
+
+.item-info .description {
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+.footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #0b0d13;
+  align-items: center;
+}
+
+.footer-nav-links {
+  margin-top: 32px;
+  display: flex;
+  gap: 40px;
+}
+
+.footer-nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+}
+
+.footer-link {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-top: 42.5px;
+}
+
+.footer-link .social {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-link .app {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 26.5px;
+  margin-bottom: 31.75px;
+}
+
+.footer-text p {
+  line-height: 24px;
+  font-weight: 400;
+  font-size: 16px;
+  color: white;
+}
+
+.festival-item :hover {
+  cursor: pointer;
+}
+
+@media screen and (max-width: 767px) {
+  .header {
+    padding: 12px 16px;
+  }
+
+  .header-left {
+    gap: 8px;
+  }
+
+  .header-logo {
+    width: 60px;
+    height: 40px;
+  }
+
+  .header-nav-links {
+    display: none;
+  }
+
+  .header-buttons {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .main-content {
+    padding: 0;
+  }
+
+  .festival-banner img {
+    height: auto;
+  }
+
+  .banner-overlay h1 {
+    font-size: 18px;
+  }
+
+  .banner-overlay p {
+    font-size: 12px;
+  }
+
+  .festival-list {
+    padding: 0 16px;
+  }
+
+  .festival-item {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .festival-item img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .footer {
+    padding: 20px 16px;
+  }
+
+  .footer-nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .footer-nav-links a {
+    width: 90px;
+  }
+
+  .footer-link {
+    align-items: center;
+    flex-direction: column;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .header {
+    padding: 16px 24px;
+  }
+
+  .header-nav-links {
+    display: none;
+  }
+
+  .header-buttons {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+  }
+
+  .main-content {
+    padding: 0;
+  }
+
+  .festival-banner img {
+    height: auto;
+  }
+
+  .banner-overlay h1 {
+    font-size: 20px;
+  }
+
+  .banner-overlay p {
+    font-size: 14px;
+  }
+
+  .festival-list {
+    padding: 0 24px;
+  }
+
+  .festival-item img {
+    width: 150px;
+    height: 210px;
+  }
+
+  .footer {
+    padding: 24px 24px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .menu {
+    display: none;
+  }
+
+  .header-text {
+    display: none;
+  }
+
+  .festival-list {
+    padding: 0 80px;
+  }
+}

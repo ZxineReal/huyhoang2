@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý lễ hội - MovieAdmin</title>
+  <link rel="stylesheet" href="../css/festival-manager.css">
+  <link rel="stylesheet" href="../css/reset.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>🎬 MovieAdmin</h2>
+    <ul>
+      <li><a href="../pages/dashboard.html">Trang chủ</a></li>
+      <li><a href="../pages/movie.html">Phim</a></li>
+      <li><a href="../pages/schedule.html">Lịch chiếu</a></li>
+      <li><a href="../pages/promotion-manager.html">Khuyến mãi</a></li>
+      <li><a href="../pages/events.html">Sự kiện</a></li>
+      <li><a href="../pages/festival-manager.html">Lễ hội</a></li>
+      <li><a href="../pages/settings.html">Cài đặt</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Quản lý lễ hội</h1>
+      <div class="controls">
+        <input type="text" placeholder="Tìm kiếm lễ hội...">
+        <button class="add-button">+ Thêm Lễ Hội</button>
+      </div>
+    </div>
+
+    <table class="movie-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>ID</th>
+          <th>Tên</th>
+          <th>Nội dung</th>
+          <th>Hình ảnh</th>
+          <th>Ngày</th>
+          <th>Thao tác</th>
+        </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+
+    <div class="pagination">
+    </div>
+
+    <div id="addFestivalModal" class="modal">
+      <div class="modal-content">
+        <span class="close">×</span>
+        <h2 id="modalTitle">Thêm Lễ Hội Mới</h2>
+        <form id="addFestivalForm">
+          <div class="form-group">
+            <label for="festivalId">ID:</label>
+            <input type="text" name="id" id="festivalId" readonly>
+            <span id="festivalIdError" class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <label for="festivalName">Tên:</label>
+            <input type="text" name="name" id="festivalName">
+            <span id="festivalNameError" class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <label for="festivalContent">Nội dung:</label>
+            <textarea name="content" id="festivalContent"></textarea>
+            <span id="festivalContentError" class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <label for="festivalDate">Ngày:</label>
+            <input type="date" name="date" id="festivalDate">
+            <span id="festivalDateError" class="error-message"></span>
+          </div>
+          <div class="form-group">
+            <label for="festivalImage">Hình ảnh:</label>
+            <input type="file" name="image" id="festivalImage" accept="image/*">
+            <img id="festivalImagePreview" style="display: none;" class="movie-image">
+            <span id="festivalFileError" class="error-message"></span>
+          </div>
+          <button type="submit" id="submitBtn">Lưu</button>
+          <button type="button" id="cancelAddFestival">Hủy</button>
+        </form>
+      </div>
+    </div>
+
+    <div id="deleteFestivalModal" class="modal">
+      <div class="modal-content delete-modal-content">
+        <span class="delete-close">×</span>
+        <h2>Xác nhận xóa</h2>
+        <p>Bạn có chắc chắn muốn xóa lễ hội <span id="deleteFestivalName"></span> không?</p>
+        <div class="delete-actions">
+          <button id="confirmDelete">Xóa</button>
+          <button id="cancelDelete">Hủy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/festival-manager.js"></script>
+</body>
+</html>

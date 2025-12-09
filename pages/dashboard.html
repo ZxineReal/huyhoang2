@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bảng điều khiển quản lý phim</title>
+    <link rel="stylesheet" href="../css/dashboard.css" />
+    <link rel="stylesheet" href="../css/reset.css" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <h2>🎬 MovieAdmin</h2>
+      <ul>
+        <li><a href="../pages/dashboard.html">Trang chủ</a></li>
+        <li><a href="../pages/movie.html">Phim</a></li>
+        <li><a href="../pages/schedule.html">Lịch chiếu</a></li>
+        <li><a href="../pages/promotion-manager.html">Khuyến mãi</a></li>
+        <li><a href="../pages/events.html">Sự kiện</a></li>
+        <li><a href="../pages/festival-manager.html">Lễ hội</a></li>
+        <li><a href="../pages/settings.html">Cài đặt</a></li>
+      </ul>
+    </div>
+    <div class="main">
+      <h1>Tổng quan bảng điều khiển</h1>
+      <div class="top-right">
+        <img class="bell-icon" src="../assets/icons/bell.png" alt="Thông báo">
+        <img src="../assets/icons/ava.png" alt="Ảnh đại diện" class="avatar">
+      </div>
+      <div class="overview">
+        <div class="card">
+          <h3>Tổng số phim</h3>
+          <p>0</p>
+        </div>
+        <div class="card">
+          <h3>Phim đang chiếu</h3>
+          <p>0</p>
+        </div>
+        <div class="card">
+          <h3>Phim sắp chiếu</h3>
+          <p>0</p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Lịch chiếu hôm nay</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Giờ</th>
+              <th>Phim</th>
+              <th>Rạp</th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="section">
+        <h2>Trạng thái phim</h2>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Tên phim</th>
+              <th>Thể loại</th>
+              <th>Trạng thái</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="detailModal" class="modal">
+        <div class="modal-content">
+          <span class="close">×</span>
+          <h2>Chi tiết phim</h2>
+          <div class="detail-content">
+            <p><strong>Tên phim:</strong> <span id="detailName"></span></p>
+            <p><strong>Mã phim:</strong> <span id="detailId"></span></p>
+            <p><strong>Thể loại:</strong> <span id="detailGenre"></span></p>
+            <p><strong>Xếp hạng:</strong> <span id="detailRating"></span></p>
+            <p><strong>Trạng thái:</strong> <span id="detailStatus"></span></p>
+            <p><strong>Thời gian cập nhật:</strong> <span id="detailUpdatedAt"></span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    
+    <script src="../js/dashboard.js"></script>
+  </body>
+</html>

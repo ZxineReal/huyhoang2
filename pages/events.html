@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý sự kiện - MovieAdmin</title>
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/events.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>🎬 MovieAdmin</h2>
+    <ul>
+      <li><a href="../pages/dashboard.html">Trang chủ</a></li>
+      <li><a href="../pages/movie.html">Phim</a></li>
+      <li><a href="../pages/schedule.html">Lịch chiếu</a></li>
+      <li><a href="../pages/promotion-manager.html">Khuyến mãi</a></li>
+      <li><a href="../pages/events.html">Sự kiện</a></li>
+      <li><a href="../pages/festival-manager.html">Lễ hội</a></li>
+      <li><a href="../pages/settings.html">Cài đặt</a></li>
+    </ul>
+  </div>
+
+  <div class="main">
+    <div class="header">
+      <h1>Quản lý sự kiện</h1>
+      <div class="controls">
+        <input type="text" placeholder="Tìm kiếm sự kiện...">
+        <button class="add-button">+ Thêm sự kiện</button>
+      </div>
+    </div>
+
+    <table class="movie-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>ID</th>
+          <th>Tên sự kiện</th>
+          <th>Nội dung sự kiện</th>
+          <th>Hình ảnh</th>
+          <th>Ngày áp dụng</th>
+          <th>Thao tác</th>
+        </tr>
+      </thead>
+      <tbody>
+      </tbody>
+    </table>
+
+    <div class="pagination">
+      
+    </div>
+
+   
+    <div id="eventModal" class="modal">
+      <div class="modal-content">
+        <span class="close">×</span>
+        <h2 id="modalTitle">Thêm sự kiện</h2>
+        <form id="eventForm">
+          <div class="form-group">
+            <label for="eventId">ID</label>
+            <input type="text" id="eventId" readonly>
+            <span class="error-message" id="eventIdError"></span>
+          </div>
+          <div class="form-group">
+            <label for="eventName">Tên sự kiện</label>
+            <input type="text" id="eventName">
+            <span class="error-message" id="eventNameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="eventContent">Nội dung sự kiện</label>
+            <textarea id="eventContent"></textarea>
+            <span class="error-message" id="eventContentError"></span>
+          </div>
+          <div class="form-group">
+            <label for="selectedDate">Ngày áp dụng</label>
+            <input type="date" id="selectedDate">
+            <span class="error-message" id="selectedDateError"></span>
+          </div>
+          <div class="form-group">
+            <label for="eventFile">Hình ảnh</label>
+            <input type="file" id="eventFile" accept=".jpg,.jpeg,.png">
+            <span class="error-message" id="eventFileError"></span>
+          </div>
+          <button type="submit" id="submitBtn">Lưu</button>
+        </form>
+      </div>
+    </div>
+
+    
+    <div id="deleteModal" class="modal">
+      <div class="modal-content delete-modal-content">
+        <span class="close delete-close">×</span>
+        <h2>Xác nhận xóa</h2>
+        <p>Bạn có chắc chắn muốn xóa sự kiện <span id="deleteEventName"></span>?</p>
+        <div class="delete-actions">
+          <button id="confirmDelete">Xóa</button>
+          <button id="cancelDelete">Hủy</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/events.js"></script>
+</body>
+</html>

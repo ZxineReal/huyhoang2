@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý phim</title>
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/movie.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>🎬 MovieAdmin</h2>
+        <ul>
+            <li><a href="../pages/dashboard.html">Trang chủ</a></li>
+            <li><a href="../pages/movie.html">Phim</a></li>
+            <li><a href="../pages/schedule.html">Lịch chiếu</a></li>
+            <li><a href="../pages/promotion-manager.html">Khuyến mãi</a></li>
+            <li><a href="../pages/events.html">Sự kiện</a></li>
+            <li><a href="../pages/festival-manager.html">Lễ hội</a></li>
+            <li><a href="../pages/settings.html">Cài đặt</a></li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <div class="header">
+            <h1>Quản lý phim</h1>
+            <div class="controls">
+                <select>
+                    <option>Tất cả thể loại</option>
+                    <option>Khoa học viễn tưởng</option>
+                    <option>Lãng mạn</option>
+                    <option>Hành động</option>
+                    <option>Chính kịch</option>
+                    <option>Hài</option>
+                </select>
+                <input type="text" placeholder="Tìm kiếm phim...">
+                <button class="add-button">+ Thêm Phim</button>
+            </div>
+        </div>
+
+        <table class="movie-table">
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>ID</th>
+                    <th>Tên phim</th>
+                    <th>Thể loại</th>
+                    <th>Mô tả</th>
+                    <th>Xuất xứ</th>
+                    <th>Thời lượng</th>
+                    <th>Độ tuổi</th>
+                    <th>Hình ảnh</th>
+                    <th>Ngày khởi chiếu</th>
+                    <th>Trạng thái</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div class="pagination">
+            <button id="prevBtn">Trước</button>
+            <button class="active" data-page="1">1</button>
+            <button data-page="2">2</button>
+            <button data-page="3">3</button>
+            <button id="nextBtn">Sau</button>
+        </div>
+    </div>
+
+    <div id="movieModal" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2 id="modalTitle">Thêm Phim</h2>
+            <form id="movieForm">
+                <div class="form-group">
+                    <label>ID</label>
+                    <input type="text" id="movieId" readonly>
+                    <span id="movieIdError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Tên Phim</label>
+                    <input type="text" id="movieName">
+                    <span id="movieNameError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Thể Loại</label>
+                    <select id="genre">
+                        <option value="">Chọn thể loại</option>
+                        <option value="Khoa học viễn tưởng">Khoa học viễn tưởng</option>
+                        <option value="Lãng mạn">Lãng mạn</option>
+                        <option value="Hành động">Hành động</option>
+                        <option value="Chính kịch">Chính kịch</option>
+                        <option value="Hài">Hài</option>
+                    </select>
+                    <span id="genreError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Mô tả</label>
+                    <textarea id="description"></textarea>
+                    <span id="descriptionError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Xuất xứ</label>
+                    <input type="text" id="origin">
+                    <span id="originError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Thời lượng (phút)</label>
+                    <input type="number" id="duration">
+                    <span id="durationError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Độ tuổi</label>
+                    <select id="ageRating">
+                        <option value="">Chọn độ tuổi</option>
+                        <option value="13+">13+</option>
+                        <option value="16+">16+</option>
+                        <option value="18+">18+</option>
+                        <option value="Không giới hạn">Không giới hạn</option>
+                    </select>
+                    <span id="ageRatingError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Ngày khởi chiếu</label>
+                    <input type="date" id="releaseDate">
+                    <span id="releaseDateError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Trạng Thái</label>
+                    <select id="status">
+                        <option value="">Chọn trạng thái</option>
+                        <option value="Đang Chiếu">Đang Chiếu</option>
+                        <option value="Sắp chiếu">Sắp chiếu</option>
+                    </select>
+                    <span id="statusError" class="error-message"></span>
+                </div>
+                <div class="form-group">
+                    <label>Chọn File</label>
+                    <input type="file" id="movieFile" accept="image/*">
+                    <span id="movieFileError" class="error-message"></span>
+                </div>
+                <button type="submit" id="submitBtn">Lưu</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="deleteModal" class="modal">
+        <div class="delete-modal-content">
+            <span class="delete-close">×</span>
+            <h2>Xác nhận xóa</h2>
+            <p>Bạn có chắc chắn muốn xóa phim <span id="deleteMovieName"></span>?</p>
+            <div class="delete-actions">
+                <button id="confirmDelete">Xóa</button>
+                <button id="cancelDelete">Hủy</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/movie.js"></script>
+</body>
+</html>
